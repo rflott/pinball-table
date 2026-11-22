@@ -1044,15 +1044,20 @@ Performance
 
 - Log out of VPinStudio client (even from a remote PC) when playing a table. 
 
-VPX 10.8.1 DMD fix
+VPX 10.9 fixes
 ---
+
+### DMD fix
 1) Display Settings > ScoreViewVPX 10.8.1 Display > B2S Backglass & FullDMD = 1  (global setting) 
 2) Plugin Settings > B2S > Modify Backglass Edit xxx.directb2s >  Add DMD Display > Show on ScoreView, then click on Detect Position (per table setting)
 3) Save (with F12 menu)
 
-Fire button not working in tables, but CSD config app sees it
----
+### Fire button not working in tables, but CSD config app sees it
 In VPinballX.ini, set JoyPlungerKey = 9
+
+### DMD dots are smeary
+---
+Plugin Settings: Serum -> Disable size -> 64px height
 
 ### Common Default Keyboard Assignments (VPX/Pinscape)
 | Pinball | Keyboard |
