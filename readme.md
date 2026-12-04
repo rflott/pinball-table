@@ -1057,7 +1057,10 @@ In VPinballX.ini, set JoyPlungerKey = 9
 
 ### DMD dots are smeary
 ---
-Plugin Settings: Serum -> Disable size -> 64px height
+1) Disable Serum plugin
+2) Disable size -> 64px height
+2) Save the settings
+4) Enable Serum plugin
 
 ### Common Default Keyboard Assignments (VPX/Pinscape)
 | Pinball | Keyboard |
