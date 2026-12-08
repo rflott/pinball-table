@@ -18,11 +18,22 @@
 - [8. Video subsystem](#8-video-subsystem)
 - [9. Addressable LEDs](#9-addressable-leds)
 - [10. Miscellaneous](#10-miscellaneous)
+  - [10.1 Knocker](#101-knocker)
+  - [10.2 Shaker motor](#102-shaker-motor)
+  - [10.3 Coin door](#103-coin-door)
+  - [10.4 Coin door adapter](#104-coin-door-adapter)
+  - [10.5 Chime box](#105-chime-box)
+  - [10.6 Interior lights](#106-interior-lights)
+  - [10.7 External HDMI & USB connector](#106-external-hdmi--usb-connector)
+  - [10.8 External LAN connector](#107-external-lan-connector)
+  - [10.9 Wireless keyboard/trackpad](#108-wireless-keyboardtrackpad)
+  - [10.10 Wireless game controller](#109-wireless-game-controller)
 - [11. Wiring diagrams](#11-wiring-diagrams)
   - [11.1 Inputs](#111-inputs)
   - [11.2 Outputs](#112-outputs)
   - [11.3 Audio/Video](#113-audiovideo)
-  - [11.4 Lights](#114--lights)
+  - [11.4 Addressable LEDs](#114--lights)
+  - [11.5 Interior lights](#115--interior-lights)
 - [12. Software](#12-software)
   - [12.1 Virtual pinball emulator apps](#121-virtual-pinball-emulator-apps)
   - [12.2 Pinup Popper frontend](#122-pinup-popper-frontend)
@@ -223,7 +234,8 @@ It includes the following:
 | [Button Board and 2x Flipper Button Boards](https://www.clevelandsoftwaredesign.com/pinball-parts/p/virtual-pinball-button-hookup-kit) | button interface to PinOne |
 | [Williams Style Plunger](https://www.clevelandsoftwaredesign.com/pinball-parts/p/virtual-pinball-plunger-attachment) | |
 | [Service Board](https://www.clevelandsoftwaredesign.com/pinball-parts/p/expansion-breakout-board-zx5y6) | not used, the one in the real coin door is used instead |
-| [Shaker motor](https://www.clevelandsoftwaredesign.com/pinball-parts/p/ultimate-pinball-shaker-motor)
+| [Shaker motor](https://www.clevelandsoftwaredesign.com/pinball-parts/p/ultimate-pinball-shaker-motor) |
+| [12V 10A Power supply](https://www.clevelandsoftwaredesign.com/pinball-parts/p/12v-10a-power-supply-with-cord) |
 
 The various devices in the kit were connected based on this [CSD documentation](https://pinball-docs.clevelandsoftwaredesign.com/docs/category/builders-kits).
 
@@ -561,7 +573,7 @@ The [CSDAddressableControllerTool.exe app](https://pinball-docs.clevelandsoftwar
 
 # 10. Miscellaneous
 
-### Knocker
+## 10.1 Knocker
 
 For the knocker, the [Cleveland Software Designs Knocker kit](https://www.clevelandsoftwaredesign.com/pinball-parts/p/12v-to-24v-knocker-circuit-conversion-kit?utm_medium=order-summary&utm_source=order-status&utm_content=name) is used. 
 
@@ -579,7 +591,7 @@ The knocker is used to make a loud "knock" noise when a player has won a game. I
 |---|---|
 | May 4, 2026 | [Cleveland Software Designs 12v to 24v knocker circuit conversion kit](https://www.clevelandsoftwaredesign.com/pinball-parts/p/12v-to-24v-knocker-circuit-conversion-kit?utm_medium=order-summary&utm_source=order-status&utm_content=name) |
 
-### Shaker motor
+## 10.2 Shaker motor
 
 For the shaker motor, the [Cleveland Software Designs Shaker motor](https://www.clevelandsoftwaredesign.com/pinball-parts/p/ultimate-pinball-shaker-motor) is used. 
 
@@ -594,7 +606,7 @@ It is bolted through the cabinet floor since it needs a very secure mount so tha
 |---|---|
 | Feb 20, 2026 | [Virtual Pinball Builders Kit (medium/large) from Cleveland Software Designs](https://www.clevelandsoftwaredesign.com/pinball-parts/p/virtual-pinball-builders-kit?utm_medium=order-summary&utm_source=order-status&utm_content=name) |
 
-### Coin door
+## 10.3 Coin door
 
 For the coin door, the [Williams/Bally Coin Door with wiring harness](https://www.pinballlife.com/williamsbally-coin-door.html?) is used. 
 
@@ -616,7 +628,7 @@ In addition, micro-switches were epoxied glued to the *coin reject* buttons and 
 | Feb 21, 2026 | [1/4-20 Coin Door Whiz Flange Locknut](https://www.pinballlife.com/14-20-coin-door-whiz-flange-locknut.html?)
 | Mar  9, 2026 | [Micro Limit Switch 3 Pin SPDT 1NO 1NC Snap Action](https://www.amazon.com/dp/B09SWCJ8FF)
 
-### Coin door adapter
+## 10.4 Coin door adapter
 This allows you to use the service board connector on the CSD PinOne board to directly plug into a Williams coin door. This will map the coin door slam tilt, both coin switches and the 4 service buttons to the CSD inputs and the 5v outputs will power the coin lights built into the door.
 
 <img src="./images/Coin-door-adapter-installed.jpg" width="40%" height="40%">
@@ -625,15 +637,15 @@ This allows you to use the service board connector on the CSD PinOne board to di
 |---|---|
 | Feb 22, 2026 | [Cleveland Software Designs Williams Coin Door Adapter](https://www.clevelandsoftwaredesign.com/pinball-parts/p/williams-coin-door-adapter?utm_medium=order-summary&utm_source=order-status&utm_content=name) |
 
-### Chime box
+## 10.5 Chime box
 For the chime box, the [Intense Arcade Three Note Chime box](https://intensearcade.com/three-note-chime-unit) is used. 
 
 <img src="./images/Intense-Arcade-Three-Note-Chime-Unit.png" alt="Description" width="40%" height="40%">\
 *Chime unit*
 
-A 3-note chime box was added inside the pinball table box. Since the chime coils require a high current, high current controller outputs must be used. One of the note coils uses the CSD PinOne controller high current output (since it was the last one) and the other two are interfaced to the PinOne through a [CSD Simple two output board](https://www.clevelandsoftwaredesign.com/pinball-parts/p/simple-two-output-board) to convert two CSD PinOne low current (signal) outputs to high current outputs. Those two coils are powered by the PC's power supply (12V) not the CSD PinOne. This is done by attaching a PC power connector to the CSD Simple two output board.
+A 3-note chime box was added inside the pinball table box. Since the chime coils require high current, high current controller outputs must be used. One of the note coils uses the CSD PinOne controller high current output (#11) and the other two are interfaced to the PinOne through a [CSD Simple two output board](https://www.clevelandsoftwaredesign.com/pinball-parts/p/simple-two-output-board) to convert two CSD PinOne low current (signal) outputs to high current outputs since there were no more PinOne native high current outputs left. All of the Two Output boards and the coils are powered by the CSD 12V power supply. 
 
-In addition, 3 diodes are used across the coil terminals to keep the coil flyback voltage from damaging the controller circuits.
+In addition, 3 diodes are used across the coil terminals to keep the coil flyback voltage from damaging the controller circuits and an inline fuse on the positive power line from the 12V power supply in case the coils start to overload.
 
 <img src="./images/Chime-unit-installed.jpg" alt="Description" width="40%" height="40%">\
 *Chime unit installed*
@@ -642,8 +654,25 @@ In addition, 3 diodes are used across the coil terminals to keep the coil flybac
 |---|---|
 | Sep 15, 2026 | [Intense Arcade Three Note Chime box](https://intensearcade.com/three-note-chime-unit) |
 | Sep 15, 2026 | [CSD Simple two output board](https://www.clevelandsoftwaredesign.com/pinball-parts/p/simple-two-output-board) |
+| Dec  5, 2026 | [Terminal strip](https://www.amazon.com/dp/B0B24FZWPH?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) |
+| Dec  6, 2026 | [Inline fuse](https://www.amazon.com/dp/B0DSBT9FL6?ref=ppx_yo2ov_dt_b_fed_asin_title) |
 
-### External HDMI & USB connector
+## 10.6 Interior lights
+
+| | | |
+| :---: | :---: | :---: |
+| ![](images/Interior-lights-left-side.jpg) | ![](images/Interior-lights-right-side.jpg) | ![](images/Interior-lights-rear.jpg) |
+| *Interior lights left side* | *Interior lights right side* | *Interior lights rear*  |
+
+Horizontal 12V LED light strips were placed on the inside of the cabinet in order to help when working on the cabinet. One 2 foot strip was placed in the middle of the left side panel and another in the middle of the right side panel. In addition, two ~1 ft vertical LED strips were placed near the coin door opening. The strips are driven by one of the outputs of a CSD Two Output board (using the CSD 12V power supply). The input signal to this board is driven by button 6's LED output. The coin door switch is connected to the button 6 input and is configured in the settings to trigger output 26 which is the same as this button's LED. The LED strips were enclosed in black aluminum LED strip channels with clear covers. These are not addressable LEDs, just bright white LEDs.       
+
+| Date ordered | Part |
+|---|---|
+| Nov 15, 2026 | [12V LED Strip Light Cool White 6000K](https://www.amazon.com/dp/B08P5MWVNH?th=1) |
+| Nov 29, 2026 | [Muzata 6Pack 3.3FT Black LED Strip Channel with Transparent Cover](https://www.amazon.com/dp/B08P5MWVNH?th=1) |
+| Nov 29, 2026 | [22 Gauge 2 Conductor PVC Tinned Copper Electrical Wire](https://www.amazon.com/dp/B0FH4YYJ3Y?th=1) |
+
+## 10.7 External HDMI & USB connector
 An external HDMI and USB connector was installed in the left rear hole of the bottom cabinet panel and plugged into the PC. This allows the user to connect a monitor and a keyboard physically to the PC in order to change BIOS settings (since wireless connections won't work with this PC's BIOS).
 
 <img src="./images/External-hdmi-usb-installed.jpg" alt="Description" width="40%" height="40%">\
@@ -653,7 +682,7 @@ An external HDMI and USB connector was installed in the left rear hole of the bo
 |---|---|
 | Feb 28, 2026 | [USB 3.0 & HDMI Male to Female AUX Dash Car Flush Mount Cable 3ft](https://www.amazon.com/dp/B073HZ4STM) |
 
-### External LAN connector
+## 10.8 External LAN connector
 An external LAN connector was installed in the right rear hole of the bottom cabinet panel and plugged into the PC's ethernet port. This allows the user to much higher LAN speeds when transferring files or backing up the PC.
 
 <img src="./images/External-LAN-installed.jpg" alt="Description" width="40%" height="40%">\
@@ -663,7 +692,7 @@ An external LAN connector was installed in the right rear hole of the bottom cab
 |---|---|
 | Jun 21, 2026 | [RJ45 CAT6 Panel Mount Adapter Female-Female Ethernet Pass-Through Connector](https://www.amazon.com/dp/B0CPZX5B3G) |
 
-### Wireless keyboard/trackpad
+## 10.9 Wireless keyboard/trackpad
 A wireless keyboard/trackpad combo is used to locally configure the PC & pinball tables as needed. It includes a USB adapter plugged into the PC.
 
 <img src="./images/Wireless-keyboard-trackpad.png" alt="Description" width="40%" height="40%">\
@@ -673,7 +702,7 @@ A wireless keyboard/trackpad combo is used to locally configure the PC & pinball
 |---|---|
 |  Mar 18, 2026 | [Logitech K400 Plus Wireless Touch TV Keyboard](https://www.amazon.com/dp/B014EUQOGK?ref=ppx_yo2ov_dt_b_fed_asin_title) |
 
-### Wireless game controller
+## 10.10 Wireless game controller
 
 A wireless game controller is used to play arcade games on the pinball table. The controller's adapter is plugged into a PC USB port. To observe its properties, type **(Windows key)-R joy.cpl** and then click on **Properties**. This should show the windows joystick properties. Clicking on buttons and moving the joystick on the controller should highlight various buttons and joystick movements on the Test screen. 
 
@@ -763,8 +792,17 @@ Glass to cover the playfield was sourced from a local vendor - Miller's Glass & 
 ## 11.3 Audio/Video
 ![Audio/Video](./images/Pinball-cabinet-Audio-Video.png)
 
-## 11.4  Lights
-![Lights](./images/Pinball-cabinet-Lights.png)
+## 11.4  Addressable LEDs
+![Addressable LEDs](./images/Pinball-cabinet-Lights.png)
+
+## 11.5  Interior lights
+TODO
+<img src="./images/Interior-lights-left-side.jpg" width="40%" height="40%">
+*Interior lights left side*
+<img src="./images/Interior-lights-right-side.jpg" width="40%" height="40%">
+*Interior lights right side*
+<img src="./images/Interior-lights-front.jpg" width="40%" height="40%">
+*Interior lights front*
 
 # 12. Software
 
