@@ -664,7 +664,9 @@ In addition, 3 diodes are used across the coil terminals to keep the coil flybac
 | ![](images/Interior-lights-left-side.jpg) | ![](images/Interior-lights-right-side.jpg) | ![](images/Interior-lights-rear.jpg) |
 | *Interior lights left side* | *Interior lights right side* | *Interior lights rear*  |
 
-Horizontal 12V LED light strips were placed on the inside of the cabinet in order to help when working on the cabinet. One 2 foot strip was placed in the middle of the left side panel and another in the middle of the right side panel. In addition, two ~1 ft vertical LED strips were placed near the coin door opening. The strips are driven by one of the outputs of a CSD Two Output board (using the CSD 12V power supply). The input signal to this board is driven by button 6's LED output. The coin door switch is connected to the button 6 input and is configured in the settings to trigger output 26 which is the same as this button's LED. The LED strips were enclosed in black aluminum LED strip channels with clear covers. These are not addressable LEDs, just bright white LEDs.       
+Horizontal 12V LED light strips were placed on the inside of the cabinet in order to help when working on the cabinet. One 2 foot strip was placed in the middle of the left side panel and another in the middle of the right side panel. In addition, two ~1 ft vertical LED strips were placed near the coin door opening. 
+
+The strips are driven by one of the outputs of a CSD Two Output board (using the CSD 12V power supply). The input signal to this board is driven by button 6's LED output. The coin door switch is connected to the button 6 input and is configured in the settings to trigger output 26 which is the same as this button's LED. The LED strips were enclosed in black aluminum LED strip channels with clear covers. These are not addressable LEDs, just bright white LEDs.       
 
 | Date ordered | Part |
 |---|---|
