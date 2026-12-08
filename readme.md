@@ -855,6 +855,8 @@ I am experimenting with pre-releases of the new [VPX 10.8.1 emulator](https://gi
 In addition, some Future Pinball tables are used in this cabinet. They are also downloaded from [VPUniverse](https://vpuniverse.com/) and [VPForums](https://www.vpforums.org/). 
 
 ### Pinball FX (Steam) emulator tables
+ 
+_(Deprecated. Steam and Pinball FX were uninstalled. I didn't play the games and it used a lot of disk space.)_
 
 A few Steam Pinball FX emulator based tables were bought and are used in this cabinet. They are downloaded from [Pinball FX](https://www.pinballfx.com/). The steam emulator is installed and started upon windows boot.
 
