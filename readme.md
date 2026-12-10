@@ -1086,11 +1086,16 @@ Performance
 
 - Log out of VPinStudio client (even from a remote PC) when playing a table. 
 
+VPinMAME
+---
+Download the -sc version so that some color ROMs work (i.e. Avengers).
+Like this - VPinMAME-sc-3.7.0-1262-22e78fd-win-x64.zip
+
 VPX 10.9 fixes
 ---
 
 ### DMD fix
-1) Display Settings > ScoreViewVPX 10.8.1 Display > B2S Backglass & FullDMD = 1  (global setting) 
+1) Display Settings > ScoreViewVPX 10.9 Display > B2S Backglass & FullDMD = 1  (global setting) 
 2) Plugin Settings > B2S > Modify Backglass Edit xxx.directb2s >  Add DMD Display > Show on ScoreView, then click on Detect Position (per table setting)
 3) Save (with F12 menu)
 
