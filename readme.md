@@ -840,13 +840,13 @@ Mostly VPX 10.8.0 tables are used in this cabinet. They are downloaded from [VPU
 
 [VPX 10.8.0 config files](config/VPX%2010.8.0/) are located in the users C:\Users\Rick\AppData\Roaming\VPinballX\ folder
 
-### Visual Pinball X (VPX 10.8.1) emulator
+### Visual Pinball X (VPX 10.9) emulator
 
-*Installation folder: c:\vPinball\VPX10.8.1\\*
+*Installation folder: c:\vPinball\VPX10.9\\*
 
-I am experimenting with pre-releases of the new [VPX 10.8.1 emulator](https://github.com/vpinball/vpinball) using the VPX 10.8.0 tables. The current results look good.
+I am experimenting with pre-releases of the new [VPX 10.9 emulator](https://github.com/vpinball/vpinball) using the VPX 10.8.0 tables. The current results look good.
 
-[VPX 10.8.1 config files](config/VPX%2010.8.1/) are located in the users C:\Users\Rick\AppData\Roaming\VPinballX\10.8\ folder
+[VPX 10.9 config files](config/VPX%2010.9/) are located in the users C:\Users\Rick\AppData\Roaming\VPinballX\10.9\ folder
 
 ### Future Pinball (FP) emulator tables
 
@@ -953,10 +953,10 @@ Playlists are like a folder of games in the frontend UI that can be created and 
 
 <img src="images/Plunger-pull.jpg" width="200" alt="First Image"> <img src="images/Fire-button.jpg" width="200" alt="Second Image">
 
-1. Once a pinball table has been loaded, either pull back and release the physical plunger or, if the Fire button is lit or blinking, hit the Fire button to launch the ball. It depends on the table. 
+1. Once a ball has been loaded into the trough, either pull back and release the physical plunger or, if the Fire button is lit or blinking, hit the Fire button to launch the ball. It depends on the table. 
 2. Use the left/right flipper buttons to hit the ball. 
 3. Most newer tables have 3 balls/game. Older tables ('70s and earlier) have 5 balls/game.  
-4. Once the game is over you will need to use the Start button again to restart it. If you are out of credits, you will need to "insert" more coins and hit the Start button again.
+4. Once the game is over you will need to use the Start button again to restart it. If you are out of credits, you will need to "insert" more coins using the coin reject buttons and hit the Start button again.
 
 ### Adjust the volume on the table
 ---
@@ -979,6 +979,8 @@ Playlists are like a folder of games in the frontend UI that can be created and 
 1. Once you are back to the scrolling Pinup Popper menu, use the right under cabinet Exit button, then the right far (magna-save) flipper button twice to go back to windows. 
 
 ## Steam
+(_Deprecated_)
+
 Steam (Pinball FX) tables are configured using the [CSD documentation](https://pinball-docs.clevelandsoftwaredesign.com/docs/PinOne/Configuring/steam). Pinball FX tables are purchased and downloaded from [here](https://store.steampowered.com/app/2328760/Pinball_FX/). I bought a few just to try them out. There is a shortcut to this app on the desktop.
 
 ## Startup folder
@@ -996,7 +998,6 @@ These apps were installed and they are launched from the Windows startup folder.
 |---|---|---|
 | Start | Windows desktop | Start the Pinup Popper frontend |
 | Pause | VPX emulator | Pause the table (enter the 'P' key) |
-| ??? | Pinball FX (Steam) emulator | ??? |
 
 [JoyToKey config files](config/JoyToKey/) are located in Windows Documents folder
 
@@ -1029,7 +1030,7 @@ Individual pinball emulator Windows executables were configured to modify variou
 |  | Max Frame Rate | Off |
 |  | Power management modeMax | Prefer maximum performance |
 |  | Vertical sync | Use the 3D application setting |
-| vpinballx_bgfx64.exe (10.8.1) | Low Latency Mode | Ultra |
+| vpinballx_bgfx64.exe (10.9) | Low Latency Mode | Ultra |
 |  | Max Frame Rate | Off |
 |  | Power management modeMax | Prefer maximum performance |
 |  | Vertical sync | Use the 3D application setting |
@@ -1056,7 +1057,7 @@ Individual pinball emulator Windows executables were configured to modify variou
 
 ## Windows desktop apps & scripts
 - _Restore ScreenRes.bat_, _ScreenRes.txt_: restore the screenres.txt file so the monitors are displaying the correct screens again
-- _Restore VPinballX.ini.bat_, _VPinballX.ini_": restore the VPinballX.ini file for experimental VPX 10.8/1 emulator
+- _Restore VPinballX.ini.bat_, _VPinballX.ini_": restore the VPinballX.ini file for experimental VPX 10.9 emulator
 
 ## Windows startup apps & scripts
 These apps and scripts are started in background by Windows when it boots up.
