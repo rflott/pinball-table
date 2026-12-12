@@ -767,7 +767,9 @@ Cables inside the cabinet were placed inside raceways to cover the cables and ke
 | Mar 5, 2026 | [Cable Raceway 77in Wire Covers Under Desk Cable Management 5-Pack](https://www.amazon.com/dp/B08R75RMQT?ref=ppx_yo2ov_dt_b_fed_asin_title) |
 
 ### Fans
-One incoming PC fan and two outgoing PC fans are used to keep the cabinet cool. The incoming fan was mounted on the bottom of the cabinet to bring in cool air and the outgoing fans were mounted on the back panel of the cabinet to exhaust hot air. The outgoing fans are daisy chained together and connected to one of the PC's fan connector.
+One incoming PC fan and two outgoing PC fans are used to keep the cabinet cool. The incoming fan was mounted on the bottom of the cabinet to bring in cool air and the outgoing fans were mounted on the back panel of the cabinet to exhaust hot air. The outgoing fans are daisy chained together and connected to one of the PC's fan connector. 
+
+In addition, a removable magnetic dust cover was added to outside of the incoming fan to keep out dust from the interior of the cabinet. It can easily be removed to clean it.  
 
 <img src="./images/Fans.png" width="40%" height="40%">
 
@@ -775,6 +777,7 @@ One incoming PC fan and two outgoing PC fans are used to keep the cabinet cool. 
 |---|---|
 | Feb 21, 2026 | [CORSAIR RS120 120mm PWM Fans ](https://www.amazon.com/dp/B0D49QX74S?ref=ppx_yo2ov_dt_b_fed_asin_title) |
 | Mar 19, 2026 | [Black 2 Pack PC Fan Grill](https://www.amazon.com/dp/B0CYHB7J9H?ref=ppx_yo2ov_dt_b_fed_asin_title) |
+| Dec  8, 2026 | [120MM Fan Dust Cover](https://www.amazon.com/dp/B0H2YFWV82?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) |
 
 ### Playfield glass
 Glass to cover the playfield was sourced from a local vendor - Miller's Glass & Glazing. It is a 43"x23-3/4" 3/16" tempered glass panel, no logo.
