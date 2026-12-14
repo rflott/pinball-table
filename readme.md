@@ -14,6 +14,8 @@
 - [6. Cabinet electronics](#6-cabinet-electronics)
   - [6.1 Solenoids, outputs](#61-solenoids-outputs)
   - [6.2 Buttons, inputs](#62-buttons-inputs)
+  - [6.3 CSD Plunger](#63-csd-plunger)
+  - [6.4 CSD Accelerometer](#64-csd-accelerometer)
 - [7. Audio subsystem](#7-audio-subsystem)
 - [8. Video subsystem](#8-video-subsystem)
 - [9. Addressable LEDs](#9-addressable-leds)
@@ -350,7 +352,7 @@ Note: the power button is lit though a port but its button switch is sent to the
 
 <img src="./images/Future-Pinball-buttons-config.png" width="100%" height="100%">
 
-### CSD Plunger
+## 6.3 CSD Plunger
 
 The CSD plunger was installed and configured per the [documentation](https://pinball-docs.clevelandsoftwaredesign.com/docs/PinOne/Configuring/plunger). 
 
@@ -373,7 +375,7 @@ The CSD plunger was installed and configured per the [documentation](https://pin
 | Disable Plunger When Not Moving | off |
 | Disable Accelerometer On Plunger Move | on |
 
-### CSD Accelerometer
+## 6.4 CSD Accelerometer
 
 The CSD PinOne has an internal accelerometer that is used for nudging. It is configured per the [documentation](https://pinball-docs.clevelandsoftwaredesign.com/docs/PinOne/Configuring/accelerometer). 
 
