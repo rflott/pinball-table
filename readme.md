@@ -185,7 +185,7 @@ An IoT relay power strip was purchased so that when the PC is powered on, its US
 
 # 5. PC
 
-The PC ([MSI® Z370-A PRO](https://www.msi.com/Motherboard/z370-a-pro/Specification)) is an old, repurposed computer with a new high end graphics card and a higher-powered power supply added. The motherboard was removed from its PC case and put into an open chassis since the fans are installed into the pinball cabinet itself.
+The PC ([MSI® Z370-A PRO](https://www.msi.com/Motherboard/z370-a-pro/Specification)) is an old, repurposed computer with a new high end graphics card and a higher-powered power supply added. The motherboard was removed from its PC case and put into an open chassis since the fans are installed into the pinball cabinet itself. The open chassis was screwed into the removable wood panel to keep it from moving around.
 - Operating System: Windows 11 Home 64-bit
 - CPU: Intel Core i7 8700 @ 3.20GHz, Coffee Lake 14nm Technology
 - RAM: 16GB Dual-Channel DDR4 @ 1333MHz (19-19-19-43)
@@ -195,8 +195,10 @@ The PC ([MSI® Z370-A PRO](https://www.msi.com/Motherboard/z370-a-pro/Specificat
 - Audio: Realtek 7.1 High Definition Audio
 - [Manual](diagrams/PC.pdf)
 
-<img src="./images/PC-installed.jpg" alt="Description" width="40%" height="40%">\
-*PC installed*
+| | | |
+| :---: | :---: | :---: |
+| ![](images/PC-installed.jpg) | ![](images/PC-frame-screwed-into-wood-panel.jpg) | 
+| *PC installed* | *PC frame screwed into wood panel* |
 
 | Date ordered | Part |
 |---|---|
