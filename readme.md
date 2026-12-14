@@ -16,6 +16,7 @@
   - [6.2 Buttons, inputs](#62-buttons-inputs)
   - [6.3 CSD Plunger](#63-csd-plunger)
   - [6.4 CSD Accelerometer](#64-csd-accelerometer)
+  - [6.5 CSD Settings config](#65-csd-settings-config)
 - [7. Audio subsystem](#7-audio-subsystem)
 - [8. Video subsystem](#8-video-subsystem)
 - [9. Addressable LEDs](#9-addressable-leds)
@@ -386,11 +387,13 @@ The CSD PinOne has an internal accelerometer that is used for nudging. It is con
 |---|---|
 | Feb 20, 2026 | [Virtual Pinball Builders Kit (medium/large) from Cleveland Software Designs](https://www.clevelandsoftwaredesign.com/pinball-parts/p/virtual-pinball-builders-kit?utm_medium=order-summary&utm_source=order-status&utm_content=name) |
 
-### CSD Settings config
+## 6.5 CSD Settings config
 
 Miscellaneous CSD PinOne board settings. 
 
 <img src="./images/CSD settings config.png">
+
+ Button 6 is configured to turn on button LED 26 (its led). Button 6 is the coin door and button LED 26 is its LED. Button LED 26 is connected to a CSD Two Output Board that triggers the internal LED lights. This makes the internal LED lights turn on when the coin door is opened.
 
 # 7. Audio subsystem
 
