@@ -393,7 +393,7 @@ Miscellaneous CSD PinOne board settings.
 
 <img src="./images/CSD settings config.png">
 
- Button 6 is configured to turn on button LED 26 (its led). Button 6 is the coin door and button LED 26 is its LED. Button LED 26 is connected to a CSD Two Output Board that triggers the internal LED lights. This makes the internal LED lights turn on when the coin door is opened.
+ Button 6 is configured to turn on button LED 26. Button 6 is the coin door and button LED 26 is its associated LED. It is not connected to an LED but instead connected to a CSD Two Output Board that triggers the internal LED lights. The Two Output Board was needed to supply the high current required by the string of LEDs. This makes the internal LED lights turn on when the coin door is opened.
 
 # 7. Audio subsystem
 
