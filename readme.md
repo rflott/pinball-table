@@ -36,7 +36,6 @@
   - [11.2 Outputs](#112-outputs)
   - [11.3 Audio/Video](#113-audiovideo)
   - [11.4 Addressable LEDs](#114--lights)
-  - [11.5 Interior lights](#115--interior-lights)
 - [12. Software](#12-software)
   - [12.1 Virtual pinball emulator apps](#121-virtual-pinball-emulator-apps)
   - [12.2 Pinup Popper frontend](#122-pinup-popper-frontend)
@@ -198,6 +197,11 @@ The PC ([MSI® Z370-A PRO](https://www.msi.com/Motherboard/z370-a-pro/Specificat
 - Audio: Realtek 7.1 High Definition Audio
 - [Manual](diagrams/PC.pdf)
 
+| Device | Port |
+|---|---|
+| CSD PinOne controller | COM 3 |
+| Wemos (RGB lights controller) | COM 5 |
+
 | | | |
 | :---: | :---: | :---: |
 | ![](images/PC-installed.jpg) | ![](images/PC-frame-screwed-into-wood-panel.jpg) | 
@@ -209,6 +213,7 @@ The PC ([MSI® Z370-A PRO](https://www.msi.com/Motherboard/z370-a-pro/Specificat
 | Dec 10, 2025 | [CORSAIR RM850x ATX 3.1 PCIe 5.1 750W Power Supply](https://www.amazon.com/dp/B0DJ1JL3MK) |
 | Feb 21, 2026 | [AL01 Open Frame Computer case ](https://www.amazon.com/dp/B0C59W6JKD) |
 | Feb 21, 2026 | [USB 3.0 PCIE Card 5-Port](https://www.amazon.com/dp/B09MFPGMH5?ref=ppx_yo2ov_dt_b_fed_asin_title) |
+
 
 # 6. Cabinet electronics
 
@@ -675,6 +680,8 @@ In addition, 3 diodes are used across the coil terminals to keep the coil flybac
 
 The strips are driven by one of the outputs of a CSD Two Output board (using the CSD 12V power supply). The input signal to this board is driven by button 6's LED output. The coin door switch is connected to the button 6 input and is configured in the settings to trigger output 26 which is the same as this button's LED. The LED strips were enclosed in black aluminum LED strip channels with clear covers. These are not addressable LEDs, just bright white LEDs.       
 
+The wiring diagram for the lights is on the [cabinet inputs wiring diagram](#11-wiring-diagrams) (since it is driven by the coin door input switch).
+
 | Date ordered | Part |
 |---|---|
 | Nov 15, 2026 | [12V LED Strip Light Cool White 6000K](https://www.amazon.com/dp/B08P5MWVNH?th=1) |
@@ -806,15 +813,6 @@ Glass to cover the playfield was sourced from a local vendor - Miller's Glass & 
 
 ## 11.4  Addressable LEDs
 ![Addressable LEDs](./images/Pinball-cabinet-Lights.png)
-
-## 11.5  Interior lights
-TODO
-<img src="./images/Interior-lights-left-side.jpg" width="40%" height="40%">
-*Interior lights left side*
-<img src="./images/Interior-lights-right-side.jpg" width="40%" height="40%">
-*Interior lights right side*
-<img src="./images/Interior-lights-front.jpg" width="40%" height="40%">
-*Interior lights front*
 
 # 12. Software
 
