@@ -217,7 +217,7 @@ The PC ([MSI® Z370-A PRO](https://www.msi.com/Motherboard/z370-a-pro/Specificat
 
 # 6. Cabinet electronics
 
-#### [Cleveland Software Designs Virtual Pinball Builders Kit (medium/large)](https://www.clevelandsoftwaredesign.com/pinball-parts/p/virtual-pinball-builders-kit)
+#### [Cleveland Software Designs Virtual Pinball Builders Kit (medium/large)](https://www.clevelandsoftwaredesign.com/pinball-parts/p/virtual-pinball-builders-kit-clevelandsoftwaredesign-vpin-virtualpinball)
 ![](./images/CSD-Builders-Kit.png)
 
 As the main controller, the Cleveland Software Designs PinOne is used along with its accessories. It is part of a virtual pinball builders kit.
